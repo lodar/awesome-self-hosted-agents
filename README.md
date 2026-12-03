@@ -33,6 +33,7 @@ An entry marked (submitted by its maintainer) was added by the people who make t
 - [Tale](https://github.com/tale-project/tale) - Shared project workspace for team tasks, sandboxed agents, and deliverable review. (submitted by its maintainer)
 - [YYLO](https://github.com/yylo-dev/yylo) - Command-line orchestrator that runs Claude Code, Codex, Cursor, Gemini and Pi as subagents. (submitted by its maintainer)
 - [OpenAmer](https://github.com/openamer/openamer) - Fork of Hermes Agent that drives your Windows, macOS or Linux desktop in the background. (open-core) (submitted by its maintainer)
+- [Sillage](https://github.com/MarlBurroW/sillage) - Workspace that runs Claude Code, Codex, OpenCode and more, with sessions you pick up from a phone. (submitted by its maintainer)
 
 ## Coding agents
 
