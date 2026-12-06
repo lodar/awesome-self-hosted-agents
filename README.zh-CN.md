@@ -34,6 +34,7 @@
 - [YYLO](https://github.com/yylo-dev/yylo) - 可将 Claude Code、Codex、Cursor、Gemini 和 Pi 作为子智能体运行的命令行编排器。（由项目维护者提交）
 - [OpenAmer](https://github.com/openamer/openamer) - Hermes Agent 的分支，可在后台操作你的 Windows、macOS 或 Linux 桌面。 (open-core)（由项目维护者提交）
 - [Sillage](https://github.com/MarlBurroW/sillage) - 可运行 Claude Code、Codex、OpenCode 等的工作空间，可从手机接续会话。（由项目维护者提交）
+- [kwant](https://github.com/alexsergivan/kwant) - 一个自托管 Rust 二进制文件中的 AI 机器人团队，支持任务交接、定时任务和审批。（由项目维护者提交）
 
 ## 编程智能体
 
