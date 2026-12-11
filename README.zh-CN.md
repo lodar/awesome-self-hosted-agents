@@ -18,7 +18,6 @@
 - [记忆与知识](#记忆与知识)
 - [可观测性](#可观测性)
 - [硬件](#硬件)
-- [OpenBot™ by CopilotKit](https://github.com/CopilotKit/OpenBot) - 可自行托管的 AI 同事工作空间。自带模型、智能体和工具。 (open-core)
 
 ## 智能体运行环境
 
@@ -36,6 +35,7 @@
 - [OpenAmer](https://github.com/openamer/openamer) - Hermes Agent 的分支，可在后台操作你的 Windows、macOS 或 Linux 桌面。 (open-core)（由项目维护者提交）
 - [Sillage](https://github.com/MarlBurroW/sillage) - 可运行 Claude Code、Codex、OpenCode 等的工作空间，可从手机接续会话。（由项目维护者提交）
 - [kwant](https://github.com/alexsergivan/kwant) - 一个自托管 Rust 二进制文件中的 AI 机器人团队，支持任务交接、定时任务和审批。（由项目维护者提交）
+- [OpenBot](https://github.com/CopilotKit/OpenBot) - 可自行托管的 AI 同事工作空间。需要单独授权的 CopilotKit Intelligence。 (open-core)（由项目维护者提交）
 
 ## 编程智能体
 
