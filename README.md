@@ -35,7 +35,7 @@ An entry marked (submitted by its maintainer) was added by the people who make t
 - [OpenAmer](https://github.com/openamer/openamer) - Fork of Hermes Agent that drives your Windows, macOS or Linux desktop in the background. (open-core) (submitted by its maintainer)
 - [Sillage](https://github.com/MarlBurroW/sillage) - Workspace that runs Claude Code, Codex, OpenCode and more, with sessions you pick up from a phone. (submitted by its maintainer)
 - [kwant](https://github.com/alexsergivan/kwant) - Team of AI bots in one self-hosted Rust binary, with handoffs, routines and approvals. (submitted by its maintainer)
-- [OpenBot™ by CopilotKit](https://github.com/CopilotKit/OpenBot) - Self-hostable workspace for AI coworkers. Bring your own models, agents and tools. (open-core) (submitted by its maintainer)
+- [OpenBot™ by CopilotKit](https://github.com/CopilotKit/OpenBot) - Self-hostable workspace for AI coworkers. Bring your own models, agents and tools. (open-core)
 
 ## Coding agents
 

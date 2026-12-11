@@ -18,7 +18,7 @@
 - [记忆与知识](#记忆与知识)
 - [可观测性](#可观测性)
 - [硬件](#硬件)
-- [OpenBot™ by CopilotKit](https://github.com/CopilotKit/OpenBot) - 可自行托管的 AI 同事工作空间。自带模型、智能体和工具。 (open-core)（由项目维护者提交）
+- [OpenBot™ by CopilotKit](https://github.com/CopilotKit/OpenBot) - 可自行托管的 AI 同事工作空间。自带模型、智能体和工具。 (open-core)
 
 ## 智能体运行环境
 
