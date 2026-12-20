@@ -62,7 +62,7 @@ An entry marked (submitted by its maintainer) was added by the people who make t
 - [vLLM](https://github.com/vllm-project/vllm) - Model serving engine with an OpenAI-compatible API.
 - [LiteLLM](https://github.com/BerriAI/litellm) - Self-hosted proxy server for model APIs. (open core)
 - [Bifrost](https://github.com/maximhq/bifrost) - AI gateway with one OpenAI-compatible API for hosted and self-hosted model providers.
-- [ai-panel](https://github.com/ai-dashboad/ai-panel) - Self-hosted AI API gateway with OpenAI and Anthropic compatible endpoints. (submitted by its maintainer)
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - Self-hosted AI API gateway with per-user keys, prepaid balances and usage billing. (submitted by its maintainer)
 
 ## Sandboxes
 
