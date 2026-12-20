@@ -62,6 +62,7 @@
 - [vLLM](https://github.com/vllm-project/vllm) - 提供兼容 OpenAI API 的模型服务引擎。
 - [LiteLLM](https://github.com/BerriAI/litellm) - 可自托管的模型 API 代理服务器。 (open core)
 - [Bifrost](https://github.com/maximhq/bifrost) - AI 网关，用一个兼容 OpenAI 的 API 接入托管和自托管的模型提供方。
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - 自托管 AI API 网关，提供每用户密钥、预付余额和用量计费。（由项目维护者提交）
 
 ## 沙箱
 
